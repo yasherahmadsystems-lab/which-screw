@@ -1,0 +1,4 @@
+project_id = "frameforge"
+
+[functions.rig-lab]
+verify_jwt = false
